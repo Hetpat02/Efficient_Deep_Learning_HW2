@@ -1,0 +1,14 @@
+# vgg13_unstructured.yaml
+# Target: 80% overall sparsity for unstructured pruning
+# Strategy: Skip first layer (features.0.weight), gradually increase sparsity in deeper layers
+
+prune_ratios:
+  features.3.weight: 0.50
+  features.7.weight: 0.54
+  features.10.weight: 0.58
+  features.14.weight: 0.65
+  features.17.weight: 0.73
+  features.21.weight: 0.78
+  features.24.weight: 0.80
+  features.28.weight: 0.83
+  features.31.weight: 0.85

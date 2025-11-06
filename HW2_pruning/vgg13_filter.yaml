@@ -1,0 +1,14 @@
+# vgg13_filter.yaml
+# Target: 40% overall sparsity for filter pruning
+# Strategy: Skip first layer (features.0.weight), more conservative pruning for filters
+
+prune_ratios:
+  features.3.weight: 0.25
+  features.7.weight: 0.30
+  features.10.weight: 0.32
+  features.14.weight: 0.35
+  features.17.weight: 0.40
+  features.21.weight: 0.42
+  features.24.weight: 0.45
+  features.28.weight: 0.45
+  features.31.weight: 0.48
